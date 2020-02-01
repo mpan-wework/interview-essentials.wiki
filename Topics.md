@@ -46,6 +46,7 @@
 
 * meta programming
 * controller/model/client
+* rspec
 
 ## Golang
 
