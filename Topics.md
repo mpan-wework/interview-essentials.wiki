@@ -14,6 +14,7 @@
 * message queue
 * rest
 * graphql
+* multi-thread/async
 
 # Algorithm
 
