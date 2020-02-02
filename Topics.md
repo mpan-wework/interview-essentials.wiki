@@ -31,6 +31,7 @@
 * babel
 * webpack
 * typescript
+* dependency injection
 
 ## CSS
 
