@@ -1,6 +1,7 @@
 # Front-end
 
 * cors/csrf
+* cdn
 * 防盗链
 * 镜像回流
 * html1.1/html2
@@ -15,6 +16,17 @@
 * rest
 * graphql
 * multi-thread/async
+* service discovery
+* service mesh
+
+# Dev-ops
+
+* docker
+* k8s
+* jenkins
+* github actions
+* netlify
+* circleci
 
 # Algorithm
 
@@ -57,3 +69,5 @@
 ## Java
 
 # Other
+
+## Git
