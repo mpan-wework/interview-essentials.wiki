@@ -44,6 +44,7 @@
 * webpack
 * typescript
 * dependency injection
+* promise
 
 ## css
 
@@ -66,7 +67,7 @@
 
 * composition
 
-## Java
+## java
 
 # Other
 
