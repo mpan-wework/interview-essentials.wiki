@@ -1,12 +1,12 @@
-# Front-end
+# frontend
 
 * cors/csrf
 * cdn
-* 防盗链
-* 镜像回流
+* anti-leech
+* mirror
 * html1.1/html2
 
-# Back-end
+# backend
 
 * session/auth
 * cors/csrf
