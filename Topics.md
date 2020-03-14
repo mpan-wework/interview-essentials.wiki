@@ -61,6 +61,7 @@
 
 * meta programming
 * controller/model/client
+* job
 * rspec
 
 ## golang
