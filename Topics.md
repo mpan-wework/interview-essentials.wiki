@@ -19,7 +19,7 @@
 * service discovery
 * service mesh
 
-# Dev-ops
+# dev-ops
 
 * docker
 * k8s
@@ -28,15 +28,15 @@
 * netlify
 * circleci
 
-# Algorithm
+# algorithm
 
 * object-oriented
 * observer
 * singleton
 
-# Language
+# language
 
-## Javascript
+## javascript
 
 * commonjs/umd/es
 * es standard
@@ -45,24 +45,24 @@
 * typescript
 * dependency injection
 
-## CSS
+## css
 
 * selector priority
 * css module
 * postcss
 
-## React
+## react
 
 * hooks/context
 * router
 
-## Ruby/Rails
+## ruby/rails
 
 * meta programming
 * controller/model/client
 * rspec
 
-## Golang
+## golang
 
 * composition
 
