@@ -67,6 +67,7 @@
 ## golang
 
 * composition
+* goroutine
 
 ## java
 
