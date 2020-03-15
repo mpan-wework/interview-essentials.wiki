@@ -33,6 +33,8 @@
 * object-oriented
 * observer
 * singleton
+* decorator
+* composite
 
 # language
 
@@ -66,7 +68,6 @@
 
 ## golang
 
-* composition
 * goroutine
 
 ## java
