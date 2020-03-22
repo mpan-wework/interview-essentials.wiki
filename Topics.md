@@ -35,6 +35,7 @@
 * singleton
 * decorator
 * composite
+* min heap
 
 # language
 
