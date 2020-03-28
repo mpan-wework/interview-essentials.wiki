@@ -16,6 +16,7 @@
 - [ ] message queue
 - [ ] rest
 - [ ] graphql
+- [ ] rpc
 - [ ] multi-thread/async
 - [ ] service discovery
 - [ ] service mesh
