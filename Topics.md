@@ -4,7 +4,8 @@
 - [ ] cdn
 - [ ] anti-leech
 - [ ] mirror
-- [ ] html1.1/html2
+- [ ] http1.1/http2
+- [ ] http5
 
 # backend
 
