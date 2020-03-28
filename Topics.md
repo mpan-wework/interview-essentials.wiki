@@ -64,7 +64,7 @@
 ## ruby/rails
 
 - [ ] meta programming
-- [ ] controller/model/client
+- [ ] rails/model/activerecord
 - [ ] job/sidekiq
 - [ ] mq/bunny
 - [ ] rspec
