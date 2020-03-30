@@ -53,8 +53,8 @@
 
 ## css
 
-- [ ] selector priority
-- [ ] css module
+- [x] css specificity
+- [x] css module
 - [ ] postcss
 
 ## react
