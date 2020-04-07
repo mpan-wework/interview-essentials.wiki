@@ -43,7 +43,7 @@
 
 ## javascript
 
-- [ ] commonjs/umd/es [ref](https://www.freecodecamp.org/news/anatomy-of-js-module-systems-and-building-libraries-fadcd8dbd0e/) [ref](https://gist.github.com/tracker1/59f2c13044315f88bee9)
+- [x] commonjs/umd/es [ref](https://gist.github.com/tracker1/59f2c13044315f88bee9)
 - [ ] es standard
 - [ ] babel
 - [ ] webpack
