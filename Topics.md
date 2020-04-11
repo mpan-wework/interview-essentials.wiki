@@ -60,7 +60,8 @@
 
 ## react
 
-- [ ] hooks/context
+- [ ] hooks [ref](https://www.jianshu.com/p/b9ac8fa849f1) [ref](https://medium.com/@ryardley/react-hooks-not-magic-just-arrays-cd4f1857236e)
+- [ ] context
 - [ ] router
 
 ## ruby/rails
