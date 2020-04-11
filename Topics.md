@@ -75,7 +75,9 @@
 ## node
 
 - [ ] koa [ref](https://www.youtube.com/watch?v=z84uTk5zmak)
+- [ ] promisify
 - [ ] sequelize
+- [ ] ioredis/node-redis
 
 ## golang
 
