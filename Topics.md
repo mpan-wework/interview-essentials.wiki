@@ -10,6 +10,7 @@
 # backend
 
 - [x] session/auth
+- [ ] https [ref](https://www.cloudflare.com/learning/ssl/what-is-ssl/)
 - [ ] cors/csrf
 - [ ] database/orm
 - [ ] cache
