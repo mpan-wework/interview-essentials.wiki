@@ -10,7 +10,7 @@
 # backend
 
 - [x] session/auth
-- [ ] https [ref](https://www.cloudflare.com/learning/ssl/what-is-ssl/)
+- [ ] https [ref](https://www.cloudflare.com/learning/ssl/what-is-ssl/) [ref](https://medium.com/@animeshgaitonde/how-https-works-part-1-building-blocks-64f9915b1f39)
 - [ ] cors/csrf
 - [ ] database/orm
 - [ ] cache
